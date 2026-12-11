@@ -17,6 +17,7 @@ TREE = ROOT / "src" / "data" / "trees" / "synthetic-biology.json"
 NODES_DIR = ROOT / "src" / "data" / "skill_nodes"
 QUESTIONS = ROOT / "src" / "data" / "interview_questions.json"
 HTGAA = ROOT / "src" / "data" / "htgaa_companion.json"
+CLASSES = ROOT / "src" / "data" / "biopunk_classes.json"
 OUT = ROOT / "viewer" / "index.html"
 
 
@@ -32,7 +33,10 @@ def load_data():
     htgaa = {}
     if HTGAA.exists():
         htgaa = json.loads(HTGAA.read_text(encoding="utf-8"))
-    return {"tree": tree, "details": details, "questions": questions, "htgaa": htgaa}
+    classes = {}
+    if CLASSES.exists():
+        classes = json.loads(CLASSES.read_text(encoding="utf-8"))
+    return {"tree": tree, "details": details, "questions": questions, "htgaa": htgaa, "classes": classes}
 
 
 HTML = r"""<!doctype html>
@@ -387,6 +391,9 @@ HTML = r"""<!doctype html>
   var QUESTIONS = DATA.questions || [];
   var HTGAA = DATA.htgaa || {};
   var HMAP = HTGAA.map || {};
+  var CLS = DATA.classes || {};
+  var CLS_BY_NODE = {};
+  (CLS.classes||[]).forEach(function(c){(c.nodes||[]).forEach(function(n){(CLS_BY_NODE[n]=CLS_BY_NODE[n]||[]).push(c);});});
   var NODES = TREE.nodes;
   var MAIN = new Set(TREE.mainPathNodes||[]);
   var byId = {}; NODES.forEach(function(n){byId[n.id]=n;});
@@ -631,6 +638,18 @@ HTML = r"""<!doctype html>
       }).join('')+'</div>'
         +'<div class="freenote">Prices approximate — confirm with the vendor. Do genetic-modification work only in a legal, registered space.</div>'
         +'</section>';
+    }
+    // Biopunk Lab classes that teach this skill
+    var lc=CLS_BY_NODE[id]||[];
+    if(lc.length){
+      var base=CLS.classesUrl||'https://cellsius.org/classes.html';
+      html+='<section><h4>🧪 learn it in person · Biopunk Lab, SF</h4><div class="kits">'+lc.map(function(c){
+        var when=c.status==='Defer'?'coming later':(c.status==='Pilot'?'pilot '+c.q+' 2027':c.q+' 2027');
+        return '<a class="kit" href="'+esc(base+'#'+c.id)+'" target="_blank" rel="noopener">'
+          +'<div class="kn">'+esc(c.title)+'</div>'
+          +'<div class="km"><span>'+esc(c.sessions+' x '+c.hrs+' h · '+c.level+' · '+when)+'</span><b>'+(c.price?'$'+esc(String(c.price)):'free')+'</b></div>'
+          +'<div class="kd">'+esc(c.format)+'</div></a>';
+      }).join('')+'</div></section>';
     }
     // CTA — always available; no node is ever locked
     if(s==='done'){

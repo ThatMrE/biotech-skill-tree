@@ -1,0 +1,90 @@
+{
+  "treeId": "synthetic-biology",
+  "id": "diy-neuroscience",
+  "title": {
+    "name": "diy neuroscience",
+    "level": 2
+  },
+  "project": "Neuro",
+  "video": {
+    "url": ""
+  },
+  "time": 120,
+  "level": "beginner",
+  "overview": {
+    "description": "Record electrical signals from neurons and your own muscles, and connect brain structure to behaviour.",
+    "objectives": [
+      "explain an action potential",
+      "record spikes or EMG with a low-cost amplifier",
+      "relate brain regions to function"
+    ],
+    "prerequisites": [
+      "none"
+    ]
+  },
+  "steps": {
+    "description": "Record electrical signals from neurons and your own muscles, and connect brain structure to behaviour.",
+    "intro": "Record electrical signals from neurons and your own muscles, and connect brain structure to behaviour.",
+    "tools": [
+      "Backyard Brains SpikerBox",
+      "laptop or phone with SpikeRecorder",
+      "electrodes"
+    ],
+    "estimatatedTime": {
+      "setup": 30,
+      "config": 60,
+      "testing": 30
+    },
+    "instructions": [
+      {
+        "title": "Learn the signal",
+        "description": "Review how neurons fire and why electrodes pick up voltage changes."
+      },
+      {
+        "title": "Set up the amplifier",
+        "description": "Connect the SpikerBox and test with the recording app."
+      },
+      {
+        "title": "Record",
+        "description": "Follow a Backyard Brains experiment guide to record a signal."
+      },
+      {
+        "title": "Analyse",
+        "description": "Count spikes or measure EMG amplitude and compare conditions."
+      }
+    ]
+  },
+  "submission": {
+    "description": "A screenshot of a recording with a short note on what changed between conditions."
+  },
+  "resources": [
+    {
+      "title": "Backyard Brains experiments",
+      "url": "https://backyardbrains.com/experiments"
+    },
+    {
+      "title": "Allen Brain Atlas",
+      "url": "https://atlas.brain-map.org/"
+    },
+    {
+      "title": "Nilearn",
+      "url": "https://nilearn.github.io/"
+    }
+  ],
+  "kits": [
+    {
+      "name": "Neuron SpikerBox",
+      "vendor": "Backyard Brains",
+      "url": "https://backyardbrains.com/products/spikerBox",
+      "price": "~$130-250",
+      "note": "Records spikes from invertebrate neurons."
+    },
+    {
+      "name": "Muscle SpikerBox",
+      "vendor": "Backyard Brains",
+      "url": "https://backyardbrains.com/",
+      "price": "~$100-200",
+      "note": "Records your own EMG; no animal prep."
+    }
+  ]
+}

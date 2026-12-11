@@ -70,6 +70,15 @@ def main():
     for nid in graph:
         visit(nid, [])
 
+    # --- Biopunk class catalogue points only at real nodes -------------------
+    classes_file = ROOT / "src" / "data" / "biopunk_classes.json"
+    if classes_file.exists():
+        cl = json.loads(classes_file.read_text(encoding="utf-8"))
+        for c in cl.get("classes", []):
+            for nid in c.get("nodes", []):
+                if nid not in graph:
+                    err(f"class '{c.get('id')}' references unknown node '{nid}'")
+
     # --- nothing may be locked (this tree is intentionally ungated) ---------
     for nid, n in graph.items():
         if n.get("defaultStatus") == "locked":

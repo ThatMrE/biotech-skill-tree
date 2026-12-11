@@ -7,7 +7,7 @@ SnapGene, Thermo Fisher, Bio-Rad, IDT, iGEM, Cold Spring Harbor Protocols).
 
 **▶ Live: https://biotech-skill-tree.netlify.app**
 
-**59 nodes · 189 curated resource links · 37 nodes with verified technique videos · one coherent dependency graph**
+**64 nodes · 189 curated resource links · 37 nodes with verified technique videos · one coherent dependency graph**
 that takes a learner from a sterile bench all the way to expressing, purifying, and analysing their own protein —
 and out into computational protein design, genetic circuits, cell-free systems, genome-scale assembly, and biofabrication.
 
@@ -27,6 +27,18 @@ date, and instructors from the published **Spring 2026** schedule (e.g. CRISPR �
 Gibson/Golden Gate → Week 6 *Genetic Circuits I: Assembly*). Five HTGAA-derived nodes extend the tree into the
 course's advanced scope: **computational protein design, genetic circuits, cell-free systems (TX-TL), building
 genomes, and bio design & biofabrication**. 20 nodes are week-mapped.
+
+## Biopunk Lab classes (in person)
+
+Each node's popup has a **🧪 learn it in person** section that lists the Biopunk Lab classes
+that teach the skill, with format, level, price and rollout quarter. The data lives in
+`src/data/biopunk_classes.json` (82 classes adapted from SoundBio Lab and Genspace) and links
+to the full catalogue at [cellsius.org/classes.html](https://cellsius.org/classes.html).
+`validate.py` fails the build if a class points at a node that does not exist.
+
+Five nodes came in with the catalogue: microscopy & staining, mycology & mycelium materials,
+plant tissue culture, molecular visualization and DIY neuroscience
+(`scripts_add_biopunk_nodes.py` added them; it is safe to re-run).
 
 ## Deploying
 

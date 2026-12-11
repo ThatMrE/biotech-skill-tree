@@ -1,0 +1,92 @@
+{
+  "treeId": "synthetic-biology",
+  "id": "molecular-visualization",
+  "title": {
+    "name": "molecular visualization",
+    "level": 3
+  },
+  "project": "Structure",
+  "video": {
+    "url": ""
+  },
+  "time": 90,
+  "level": "beginner",
+  "overview": {
+    "description": "Load, inspect and render protein structures from the PDB in PyMOL, ChimeraX or Blender.",
+    "objectives": [
+      "find a structure in the PDB",
+      "render cartoon, surface and active-site views",
+      "explain what a structure can and cannot show"
+    ],
+    "prerequisites": [
+      "proteins 101"
+    ]
+  },
+  "steps": {
+    "description": "Load, inspect and render protein structures from the PDB in PyMOL, ChimeraX or Blender.",
+    "intro": "Load, inspect and render protein structures from the PDB in PyMOL, ChimeraX or Blender.",
+    "tools": [
+      "PyMOL (open source) or ChimeraX",
+      "RCSB PDB",
+      "optional: Blender + Molecular Nodes"
+    ],
+    "estimatatedTime": {
+      "setup": 22,
+      "config": 45,
+      "testing": 22
+    },
+    "instructions": [
+      {
+        "title": "Find a structure",
+        "description": "Search the RCSB PDB and note method, resolution and organism."
+      },
+      {
+        "title": "Load and style",
+        "description": "Show cartoon, colour by chain, then show key residues as sticks."
+      },
+      {
+        "title": "Measure",
+        "description": "Measure a distance or highlight a binding site."
+      },
+      {
+        "title": "Render",
+        "description": "Ray-trace an image or animate a turn for a slide."
+      }
+    ]
+  },
+  "submission": {
+    "description": "A rendered image of a protein with a caption naming the PDB ID and what the view shows."
+  },
+  "resources": [
+    {
+      "title": "RCSB PDB-101",
+      "url": "https://pdb101.rcsb.org/"
+    },
+    {
+      "title": "PyMOL open-source",
+      "url": "https://pymol.org/"
+    },
+    {
+      "title": "Molecular Nodes for Blender",
+      "url": "https://bradyajohnston.github.io/MolecularNodes/"
+    }
+  ],
+  "kits": [
+    {
+      "name": "PyMOL open-source (online/free)",
+      "vendor": "Schrodinger / community",
+      "url": "https://pymol.org/",
+      "price": "free",
+      "note": "Desktop structure viewer.",
+      "diy": true
+    },
+    {
+      "name": "UCSF ChimeraX (online/free)",
+      "vendor": "UCSF RBVI",
+      "url": "https://www.cgl.ucsf.edu/chimerax/",
+      "price": "free",
+      "note": "Free for non-commercial use.",
+      "diy": true
+    }
+  ]
+}

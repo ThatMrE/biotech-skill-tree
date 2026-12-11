@@ -1860,6 +1860,86 @@
       "answer": 1,
       "explanation": "Records exist to make work reproducible and auditable. FAIR practice - linked materials with unique IDs, captured conditions/metadata, and versioned (never overwritten) entries - is what lets a colleague, an auditor, or future-you rerun the work.",
       "probe": "Why is versioning a plasmid map preferable to overwriting the file?"
+    },
+    {
+      "id": "microscopy-q1",
+      "nodeId": "microscopy",
+      "topic": "Microscopy & Staining",
+      "difficulty": "foundational",
+      "prompt": "Under the microscope, a Gram-stained cell looks purple. What does that tell you?",
+      "options": [
+        "It is Gram-negative",
+        "It is Gram-positive: a thick peptidoglycan wall kept the crystal violet",
+        "It is dead",
+        "The stain failed"
+      ],
+      "answer": 1,
+      "explanation": "Gram-positive cells keep the crystal violet-iodine complex in their thick wall and stay purple; Gram-negative cells lose it and take the pink counterstain.",
+      "probe": "What step, if done for too long, turns Gram-positive cells pink?"
+    },
+    {
+      "id": "mycology-q1",
+      "nodeId": "mycology",
+      "topic": "Mycology & Mycelium Materials",
+      "difficulty": "foundational",
+      "prompt": "Your mycelium bag shows green patches after a week. What happened?",
+      "options": [
+        "Normal mycelium colour",
+        "Mould contamination, most often Trichoderma",
+        "The mushrooms are fruiting",
+        "Too much light"
+      ],
+      "answer": 1,
+      "explanation": "Green patches are usually Trichoderma mould, a sign of contamination during hydration or packing.",
+      "probe": "Which steps would you change to prevent it next time?"
+    },
+    {
+      "id": "plant-tissue-culture-q1",
+      "nodeId": "plant-tissue-culture",
+      "topic": "Plant Tissue Culture",
+      "difficulty": "foundational",
+      "prompt": "Your explants all go brown and die within a week, with no contamination. Most likely cause?",
+      "options": [
+        "Too little sugar",
+        "Over-harsh surface sterilisation or phenolic browning",
+        "Too much light",
+        "Wrong agar brand"
+      ],
+      "answer": 1,
+      "explanation": "Clean but dead explants point to sterilant damage or phenolic browning; shorten exposure or add an antioxidant step.",
+      "probe": "How would you test which one it is?"
+    },
+    {
+      "id": "molecular-visualization-q1",
+      "nodeId": "molecular-visualization",
+      "topic": "Molecular Visualization",
+      "difficulty": "foundational",
+      "prompt": "A crystal structure is listed at 3.8 A resolution. What does that mean for your figure?",
+      "options": [
+        "Atomic detail is reliable",
+        "Side-chain positions are uncertain; trust the backbone more than side chains",
+        "It is an NMR structure",
+        "It is a predicted model"
+      ],
+      "answer": 1,
+      "explanation": "At about 3.5 A and worse, side-chain placement is weak; draw conclusions from the fold, not exact contacts.",
+      "probe": "Where in the PDB entry would you check the model's quality?"
+    },
+    {
+      "id": "diy-neuroscience-q1",
+      "nodeId": "diy-neuroscience",
+      "topic": "DIY Neuroscience",
+      "difficulty": "foundational",
+      "prompt": "Why does a SpikerBox need a ground or reference electrode?",
+      "options": [
+        "To power the amplifier",
+        "To give a baseline so the amplifier measures the difference, cancelling shared noise",
+        "To stimulate the neuron",
+        "It does not need one"
+      ],
+      "answer": 1,
+      "explanation": "Recording is differential: the reference sets the baseline, so noise common to both electrodes cancels out.",
+      "probe": "What happens to the signal if the reference sits right next to the recording electrode?"
     }
   ]
 }

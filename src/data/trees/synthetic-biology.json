@@ -852,6 +852,76 @@
       "dependencies": [
         "protein-induction"
       ]
+    },
+    {
+      "id": "microscopy",
+      "title": "microscopy & staining",
+      "description": "See cells: set up a compound microscope, make wet mounts, and read a Gram stain.",
+      "defaultStatus": "inProgress",
+      "link": "/microscopy",
+      "initialPosition": [
+        -3.6,
+        26.6
+      ],
+      "dependencies": [
+        "sterile-technique"
+      ]
+    },
+    {
+      "id": "mycology",
+      "title": "mycology & mycelium materials",
+      "description": "Grow fungi on purpose: clean culture of edible mushrooms and mycelium grown into objects.",
+      "defaultStatus": "inProgress",
+      "link": "/mycology",
+      "initialPosition": [
+        -1.4,
+        26.6
+      ],
+      "dependencies": [
+        "sterile-technique"
+      ]
+    },
+    {
+      "id": "plant-tissue-culture",
+      "title": "plant tissue culture",
+      "description": "Clone plants from tiny pieces of tissue on sterile media with plant hormones.",
+      "defaultStatus": "inProgress",
+      "link": "/plant-tissue-culture",
+      "initialPosition": [
+        0.8,
+        26.6
+      ],
+      "dependencies": [
+        "media-plates"
+      ]
+    },
+    {
+      "id": "molecular-visualization",
+      "title": "molecular visualization",
+      "description": "Load, inspect and render protein structures from the PDB in PyMOL, ChimeraX or Blender.",
+      "defaultStatus": "inProgress",
+      "link": "/molecular-visualization",
+      "initialPosition": [
+        3.0,
+        26.6
+      ],
+      "dependencies": [
+        "proteins101"
+      ]
+    },
+    {
+      "id": "diy-neuroscience",
+      "title": "diy neuroscience",
+      "description": "Record electrical signals from neurons and your own muscles, and connect brain structure to behaviour.",
+      "defaultStatus": "inProgress",
+      "link": "/diy-neuroscience",
+      "initialPosition": [
+        -1.4,
+        28.0
+      ],
+      "dependencies": [
+        "intro"
+      ]
     }
   ],
   "mainPathNodes": [

@@ -1,0 +1,91 @@
+{
+  "treeId": "synthetic-biology",
+  "id": "mycology",
+  "title": {
+    "name": "mycology & mycelium materials",
+    "level": 2
+  },
+  "project": "Fungi",
+  "video": {
+    "url": ""
+  },
+  "time": 120,
+  "level": "beginner",
+  "overview": {
+    "description": "Grow fungi on purpose: clean culture of edible mushrooms and mycelium grown into objects.",
+    "objectives": [
+      "explain mycelium, spawn and substrate",
+      "keep a fungal culture clean",
+      "grow and finish a mycelium object"
+    ],
+    "prerequisites": [
+      "sterile technique"
+    ]
+  },
+  "steps": {
+    "description": "Grow fungi on purpose: clean culture of edible mushrooms and mycelium grown into objects.",
+    "intro": "Grow fungi on purpose: clean culture of edible mushrooms and mycelium grown into objects.",
+    "tools": [
+      "grow bags or GIY substrate",
+      "agar plates",
+      "laminar flow hood or still-air box",
+      "moulds"
+    ],
+    "estimatatedTime": {
+      "setup": 30,
+      "config": 60,
+      "testing": 30
+    },
+    "instructions": [
+      {
+        "title": "Pick a system",
+        "description": "Start with a commercial grow kit or pre-inoculated material from a supplier."
+      },
+      {
+        "title": "Work clean",
+        "description": "Hydrate and pack substrate in a clean space; contamination is the main failure."
+      },
+      {
+        "title": "Grow",
+        "description": "Let mycelium colonise in the dark at room temperature until white and firm."
+      },
+      {
+        "title": "Finish",
+        "description": "Unmould and dry or bake to stop growth, following the supplier's guide."
+      }
+    ]
+  },
+  "submission": {
+    "description": "Photo of a grown and finished mycelium piece, or a clean colonised grow bag, with growth days noted."
+  },
+  "resources": [
+    {
+      "title": "Grow.bio: GIY guides",
+      "url": "https://grow.bio/"
+    },
+    {
+      "title": "North Spore: cultivation guides",
+      "url": "https://northspore.com/pages/guides"
+    },
+    {
+      "title": "Bay Area Mycological Society",
+      "url": "https://bayareamushrooms.org/"
+    }
+  ],
+  "kits": [
+    {
+      "name": "Grow It Yourself kit",
+      "vendor": "Grow.bio",
+      "url": "https://grow.bio/products/giy-kit",
+      "price": "~$35",
+      "note": "Mycelium material, mould and instructions."
+    },
+    {
+      "name": "Oyster mushroom grow kit",
+      "vendor": "North Spore",
+      "url": "https://northspore.com/",
+      "price": "~$25-35",
+      "note": "Fruits edible mushrooms on a kitchen counter."
+    }
+  ]
+}

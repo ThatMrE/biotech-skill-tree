@@ -1,0 +1,92 @@
+{
+  "treeId": "synthetic-biology",
+  "id": "microscopy",
+  "title": {
+    "name": "microscopy & staining",
+    "level": 2
+  },
+  "project": "Observation",
+  "video": {
+    "url": ""
+  },
+  "time": 60,
+  "level": "beginner",
+  "overview": {
+    "description": "See cells: set up a compound microscope, make wet mounts, and read a Gram stain.",
+    "objectives": [
+      "focus a compound microscope from low to high power",
+      "prepare a wet mount",
+      "read a Gram stain result"
+    ],
+    "prerequisites": [
+      "a compound microscope",
+      "slides and cover slips"
+    ]
+  },
+  "steps": {
+    "description": "See cells: set up a compound microscope, make wet mounts, and read a Gram stain.",
+    "intro": "See cells: set up a compound microscope, make wet mounts, and read a Gram stain.",
+    "tools": [
+      "compound microscope",
+      "slides + cover slips",
+      "Gram stain set",
+      "phone adapter for photos"
+    ],
+    "estimatatedTime": {
+      "setup": 15,
+      "config": 30,
+      "testing": 15
+    },
+    "instructions": [
+      {
+        "title": "Set up the scope",
+        "description": "Start at the lowest objective, centre the sample, then step up in power and refocus with the fine knob only."
+      },
+      {
+        "title": "Make a wet mount",
+        "description": "Place a drop of sample on a slide and lower a cover slip at an angle to avoid bubbles."
+      },
+      {
+        "title": "Stain and read",
+        "description": "Follow a published Gram stain method and record cell shape and colour."
+      },
+      {
+        "title": "Capture",
+        "description": "Photograph through the eyepiece and note the magnification."
+      }
+    ]
+  },
+  "submission": {
+    "description": "Submit a labelled micrograph with the magnification and, for bacteria, the Gram result."
+  },
+  "resources": [
+    {
+      "title": "ASM: Gram stain protocol",
+      "url": "https://asm.org/protocols"
+    },
+    {
+      "title": "Microbus: microscope care and use",
+      "url": "https://www.microscope-microscope.org/basic/microscope-guide.htm"
+    },
+    {
+      "title": "Foldscope",
+      "url": "https://foldscope.com/"
+    }
+  ],
+  "kits": [
+    {
+      "name": "Foldscope paper microscope",
+      "vendor": "Foldscope",
+      "url": "https://foldscope.com/",
+      "price": "~$2-30",
+      "note": "Ultra-low-cost field microscope; good first build."
+    },
+    {
+      "name": "Gram stain kit",
+      "vendor": "Carolina",
+      "url": "https://www.carolina.com/",
+      "price": "~$20-40",
+      "note": "Crystal violet, iodine, decolouriser and safranin for teaching."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "treeId": "synthetic-biology",
+  "id": "plant-tissue-culture",
+  "title": {
+    "name": "plant tissue culture",
+    "level": 3
+  },
+  "project": "Plants",
+  "video": {
+    "url": ""
+  },
+  "time": 150,
+  "level": "intermediate",
+  "overview": {
+    "description": "Clone plants from tiny pieces of tissue on sterile media with plant hormones.",
+    "objectives": [
+      "make plant culture media",
+      "sterilise explants without killing them",
+      "move plantlets out to soil"
+    ],
+    "prerequisites": [
+      "mixing media & pouring plates",
+      "sterile technique"
+    ]
+  },
+  "steps": {
+    "description": "Clone plants from tiny pieces of tissue on sterile media with plant hormones.",
+    "intro": "Clone plants from tiny pieces of tissue on sterile media with plant hormones.",
+    "tools": [
+      "MS media + agar",
+      "plant growth regulators",
+      "laminar flow hood",
+      "culture vessels"
+    ],
+    "estimatatedTime": {
+      "setup": 37,
+      "config": 75,
+      "testing": 37
+    },
+    "instructions": [
+      {
+        "title": "Make media",
+        "description": "Prepare MS media with sugar, agar and the hormone ratio your source protocol calls for."
+      },
+      {
+        "title": "Sterilise explants",
+        "description": "Surface-sterilise the tissue as the source protocol says, then rinse well."
+      },
+      {
+        "title": "Plate",
+        "description": "Place explants on media in the hood and seal."
+      },
+      {
+        "title": "Acclimatise",
+        "description": "Move rooted plantlets to soil under a humidity dome."
+      }
+    ]
+  },
+  "submission": {
+    "description": "Photo series of an explant from plating to rooted plantlet."
+  },
+  "resources": [
+    {
+      "title": "Plant Cell Technology: starter guide",
+      "url": "https://www.plantcelltechnology.com/"
+    },
+    {
+      "title": "NCBE: plant tissue culture",
+      "url": "https://www.ncbe.reading.ac.uk/plant-tissue-culture"
+    }
+  ],
+  "kits": [
+    {
+      "name": "Tissue culture starter kit",
+      "vendor": "Plant Cell Technology",
+      "url": "https://www.plantcelltechnology.com/",
+      "price": "~$80",
+      "note": "MS media, agar, PPM and vessels."
+    },
+    {
+      "name": "Introduction to Plant Cell Culture",
+      "vendor": "Edvotek",
+      "url": "https://www.edvotek.com/",
+      "price": "~$180",
+      "note": "Classroom kit for 10 groups (African violet)."
+    }
+  ]
+}

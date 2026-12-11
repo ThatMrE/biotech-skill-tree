@@ -300,6 +300,36 @@
         "id": "spectrophotometer",
         "description": "Measure OD600 to track cell growth and time induction.",
         "isUnlocked": true
+      },
+      {
+        "name": "Microscopy & Staining",
+        "id": "microscopy",
+        "description": "See cells: set up a compound microscope, make wet mounts, and read a Gram stain.",
+        "isUnlocked": true
+      },
+      {
+        "name": "Mycology & Mycelium Materials",
+        "id": "mycology",
+        "description": "Grow fungi on purpose: clean culture of edible mushrooms and mycelium grown into objects.",
+        "isUnlocked": true
+      },
+      {
+        "name": "Plant Tissue Culture",
+        "id": "plant-tissue-culture",
+        "description": "Clone plants from tiny pieces of tissue on sterile media with plant hormones.",
+        "isUnlocked": true
+      },
+      {
+        "name": "Molecular Visualization",
+        "id": "molecular-visualization",
+        "description": "Load, inspect and render protein structures from the PDB in PyMOL, ChimeraX or Blender.",
+        "isUnlocked": true
+      },
+      {
+        "name": "DIY Neuroscience",
+        "id": "diy-neuroscience",
+        "description": "Record electrical signals from neurons and your own muscles, and connect brain structure to behaviour.",
+        "isUnlocked": true
       }
     ]
   }
