@@ -4,7 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
 <title>Lab Cost Calculator — Biotech Skill Tree</title>
-<meta name="description" content="Estimate what a hands-on biotech training program costs for an individual or a cohort - equipment, consumables, and break-even.">
+<meta name="description" content="Estimate what a hands-on biotech training program costs for an individual or a cohort: equipment, consumables, and break-even.">
+<link rel="canonical" href="https://biotech-skill-tree.netlify.app/costs.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Synthetic Biology Skill Tree">
+<meta property="og:title" content="Lab Cost Calculator — Biotech Skill Tree">
+<meta property="og:description" content="Estimate what a hands-on biotech training program costs for an individual or a cohort: equipment, consumables, and break-even.">
+<meta property="og:url" content="https://biotech-skill-tree.netlify.app/costs.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Lab Cost Calculator — Biotech Skill Tree">
+<meta name="twitter:description" content="Estimate what a hands-on biotech training program costs for an individual or a cohort: equipment, consumables, and break-even.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -23,7 +33,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){document.documen
     --ok:#8fd36a; --warn:#ffb454; --bad:#ff6f6f; --scheme:dark;
   }
   :root[data-theme="light"]{
-    --bg:#fcfcfb; --ink:#16191c; --dim:#5f6a72; --green:#4d7c0f; --green-dim:#7ba32f;
+    --bg:#fcfcfb; --ink:#16191c; --dim:#5f6a72; --green:#4d7c0f; --green-dim:#5f7d22;
     --orange:#c2410c; --line:#e4e6e1; --panel:#ffffff; --edge:#cfd4c9;
     --surface:#ffffff; --surface-2:#fafbf8; --on-accent:#ffffff; --track:#e6e8e2;
     --info:#1e6fa8; --info-edge:#b8d4e8; --scrim:rgba(22,25,28,.42); --shadow:rgba(16,20,24,.12);
@@ -31,6 +41,11 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){document.documen
   }
   :root{color-scheme:var(--scheme)}
   *{box-sizing:border-box}
+  ::placeholder{color:var(--dim);opacity:1}
+  :focus-visible{outline:2px solid var(--green);outline-offset:2px}
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+  }
   html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
   a{color:var(--green)}
   header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;flex-wrap:wrap;

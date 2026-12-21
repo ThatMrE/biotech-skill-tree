@@ -23,6 +23,16 @@ SHARED_HEAD = r"""<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
 <title>__TITLE__</title>
 <meta name="description" content="__DESC__">
+<link rel="canonical" href="__CANON__">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Synthetic Biology Skill Tree">
+<meta property="og:title" content="__TITLE__">
+<meta property="og:description" content="__DESC__">
+<meta property="og:url" content="__CANON__">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="__TITLE__">
+<meta name="twitter:description" content="__DESC__">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -41,7 +51,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){document.documen
     --ok:#8fd36a; --warn:#ffb454; --bad:#ff6f6f; --scheme:dark;
   }
   :root[data-theme="light"]{
-    --bg:#fcfcfb; --ink:#16191c; --dim:#5f6a72; --green:#4d7c0f; --green-dim:#7ba32f;
+    --bg:#fcfcfb; --ink:#16191c; --dim:#5f6a72; --green:#4d7c0f; --green-dim:#5f7d22;
     --orange:#c2410c; --line:#e4e6e1; --panel:#ffffff; --edge:#cfd4c9;
     --surface:#ffffff; --surface-2:#fafbf8; --on-accent:#ffffff; --track:#e6e8e2;
     --info:#1e6fa8; --info-edge:#b8d4e8; --scrim:rgba(22,25,28,.42); --shadow:rgba(16,20,24,.12);
@@ -49,6 +59,11 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){document.documen
   }
   :root{color-scheme:var(--scheme)}
   *{box-sizing:border-box}
+  ::placeholder{color:var(--dim);opacity:1}
+  :focus-visible{outline:2px solid var(--green);outline-offset:2px}
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+  }
   html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
   a{color:var(--green)}
   header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
@@ -107,7 +122,7 @@ LABS_BODY = r"""
   site &mdash; this tool drafts it for you but never contacts anyone on your behalf.</p>
 
   <div class="controls">
-    <label class="search"><span>&#x2315;</span><input id="q" placeholder="search by lab, city, or country&hellip;" autocomplete="off"></label>
+    <label class="search"><span aria-hidden="true">&#x2315;</span><input id="q" type="search" aria-label="Search labs by name, city, or country" placeholder="search by lab, city, or country&hellip;" autocomplete="off"></label>
     <button class="geo" id="geoBtn" type="button">&#x1F4CD; sort by distance to me</button>
   </div>
   <div class="chips" id="regionChips"></div>
@@ -276,10 +291,10 @@ LABS_BODY = r"""
       +'  • any safety training or onboarding I’d need first\n\n'
       +'A little about me: [your background + what you want to work on].\n\n'
       +'Thanks so much!\n[your name]';
-    pop.innerHTML='<div class="pop-top"><b>Reach out to '+esc(name)+'</b><button class="x" id="px">✕</button></div>'
+    pop.innerHTML='<div class="pop-top"><b>Reach out to '+esc(name)+'</b><button class="x" id="px" type="button" aria-label="Close">✕</button></div>'
       +'<div class="pop-body"><p class="pop-note">Edit this, copy it, then send it yourself via their site or contact form. '
       +'We don’t send anything for you.</p>'
-      +'<textarea id="msg" spellcheck="false">'+esc(msg)+'</textarea>'
+      +'<textarea id="msg" aria-label="Outreach message" spellcheck="false">'+esc(msg)+'</textarea>'
       +'<div class="pop-acts"><button class="cp" id="cp">⎘ copy message</button>'
       +'<a class="go" href="'+esc(url)+'" target="_blank" rel="noopener">open their site ↗</a></div></div>';
     scrim.classList.add('show');
@@ -580,8 +595,11 @@ COSTS_CSS = r"""
 """
 
 
-def build_page(head_title, desc, css, body, active, data_obj):
-    head = SHARED_HEAD.replace("__TITLE__", head_title).replace("__DESC__", desc)
+def build_page(head_title, desc, canon, css, body, active, data_obj):
+    head = (SHARED_HEAD
+            .replace("__TITLE__", head_title)
+            .replace("__DESC__", desc)
+            .replace("__CANON__", canon))
     html = head + css + body
     html = html.replace("__NAV__", nav(active))
     html = html.replace("__THEME_JS__", THEME_JS)
@@ -597,12 +615,14 @@ def main():
 
     labs_html = build_page(
         "Find a Community Lab — Biotech Skill Tree",
-        "Find community & DIY biolabs worldwide and draft an outreach message to get hands-on access to equipment and space.",
+        "Find community and DIY biolabs worldwide and draft an outreach message to get hands-on access to equipment and space.",
+        "https://biotech-skill-tree.netlify.app/labs.html",
         LABS_CSS, LABS_BODY, "labs", labs,
     )
     costs_html = build_page(
         "Lab Cost Calculator — Biotech Skill Tree",
-        "Estimate what a hands-on biotech training program costs for an individual or a cohort - equipment, consumables, and break-even.",
+        "Estimate what a hands-on biotech training program costs for an individual or a cohort: equipment, consumables, and break-even.",
+        "https://biotech-skill-tree.netlify.app/costs.html",
         COSTS_CSS, COSTS_BODY, "costs", costs,
     )
 
