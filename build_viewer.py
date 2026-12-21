@@ -45,6 +45,17 @@ HTML = r"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
 <title>Synthetic Biology Skill Tree</title>
+<meta name="description" content="A project-based synthetic biology curriculum, from a sterile bench to a purified protein, with protocols, videos, kits, and an open dependency map.">
+<link rel="canonical" href="https://biotech-skill-tree.netlify.app/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Synthetic Biology Skill Tree">
+<meta property="og:title" content="Synthetic Biology Skill Tree">
+<meta property="og:description" content="A project-based synthetic biology curriculum, from a sterile bench to a purified protein, with protocols, videos, kits, and an open dependency map.">
+<meta property="og:url" content="https://biotech-skill-tree.netlify.app/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Synthetic Biology Skill Tree">
+<meta name="twitter:description" content="A project-based synthetic biology curriculum, from a sterile bench to a purified protein, with protocols, videos, kits, and an open dependency map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -72,12 +83,12 @@ HTML = r"""<!doctype html>
     --green:#c6f24e; --green-dim:#7f9a3a; --orange:#ff7a2f; --line:#2a3226;
     --panel:#14170f; --edge:#3a4531; --edge-hot:#c6f24e;
     --on-accent:#0a0b0a;
-    --surface:var(--surface); --surface-2:var(--surface-2); --surface-3:var(--surface-3);
+    --surface:#12150e; --surface-2:#0e110c; --surface-3:#10140e;
     --node-a:#171b13; --node-b:#0f120c;
     --head-a:#101210; --head-b:#0c0e0c;
     --panel-top-a:#191d12; --panel-top-b:#14170f;
-    --track:var(--track); --expl-bg:var(--expl-bg); --tier:var(--tier);
-    --info:var(--info); --info-edge:var(--info-edge); --info-a:#0d1620; --info-b:#0b1118;
+    --track:#1c2018; --expl-bg:#141a10; --tier:#9aa592;
+    --info:#8fd3ff; --info-edge:#3a5566; --info-a:#0d1620; --info-b:#0b1118;
     --scrim:rgba(4,5,4,.72); --scanline:rgba(255,255,255,.015);
     --shadow:rgba(0,0,0,.5); --shadow-lg:rgba(0,0,0,.7);
     --ok-tint:rgba(198,242,78,.10); --warn-tint:rgba(255,122,47,.10); --warn-ring:rgba(255,122,47,.5);
@@ -86,14 +97,14 @@ HTML = r"""<!doctype html>
   /* ---- light ---- */
   :root[data-theme="light"]{
     --bg:#fcfcfb; --bg2:#f4f5f2; --ink:#16191c; --dim:#5f6a72;
-    --green:#4d7c0f; --green-dim:#7ba32f; --orange:#c2410c; --line:#e4e6e1;
+    --green:#4d7c0f; --green-dim:#5f7d22; --orange:#c2410c; --line:#e4e6e1;
     --panel:#ffffff; --edge:#cfd4c9; --edge-hot:#4d7c0f;
     --on-accent:#ffffff;
     --surface:#ffffff; --surface-2:#fafbf8; --surface-3:#ffffff;
     --node-a:#ffffff; --node-b:#f7f8f5;
     --head-a:#ffffff; --head-b:#f6f7f4;
     --panel-top-a:#f7f8f5; --panel-top-b:#ffffff;
-    --track:#e6e8e2; --expl-bg:#f5f8ee; --tier:#c9cfc2;
+    --track:#e6e8e2; --expl-bg:#f5f8ee; --tier:#5c675f;
     --info:#1e6fa8; --info-edge:#b8d4e8; --info-a:#f2f8fc; --info-b:#eaf3fa;
     --scrim:rgba(22,25,28,.42); --scanline:rgba(0,0,0,.012);
     --shadow:rgba(16,20,24,.10); --shadow-lg:rgba(16,20,24,.18);
@@ -102,6 +113,11 @@ HTML = r"""<!doctype html>
   }
   :root{color-scheme:var(--scheme)}
   *{box-sizing:border-box}
+  ::placeholder{color:var(--dim);opacity:1}
+  :focus-visible{outline:2px solid var(--green);outline-offset:2px}
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+  }
   html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--mono);
     -webkit-font-smoothing:antialiased;overflow:hidden}
   body{background-image:repeating-linear-gradient(0deg,var(--scanline) 0 1px,transparent 1px 3px)}
@@ -262,9 +278,15 @@ HTML = r"""<!doctype html>
   @media print{
     header,.iv-controls{display:none!important}
     #interview{position:static;overflow:visible}
-    body{background:#fff;color:#000}
+    /* Screen dark-mode acid green fails on white paper. Force the AA light palette. */
+    :root,:root[data-theme="light"],:root[data-theme="dark"]{
+      --bg:#ffffff; --ink:#16191c; --dim:#5f6a72; --green:#4d7c0f; --orange:#c2410c;
+      --line:#cfd4c9; --panel:#ffffff; --surface:#ffffff; --surface-2:#ffffff; --surface-3:#ffffff;
+      --on-accent:#ffffff;
+    }
+    body{background:#fff;color:#16191c}
     .kit-q{border-color:#ccc;break-inside:avoid}
-    .kit-q .ko.ans{color:#060}
+    .kit-q .ko.ans{color:#4d7c0f}
   }
   @media (max-width:720px){.roles{grid-template-columns:1fr}.brk-row .nm{flex-basis:110px}}
 
@@ -356,7 +378,7 @@ HTML = r"""<!doctype html>
       <button class="themeBtn" id="themeBtn" type="button" aria-label="Toggle light or dark theme">◐</button>
     </div>
     <div class="hrow" style="margin-top:10px">
-      <label class="search"><span>⌕</span><input id="q" placeholder="search techniques, objectives, projects…" autocomplete="off"></label>
+      <label class="search"><span aria-hidden="true">⌕</span><input id="q" type="search" aria-label="Search techniques, objectives, and projects" placeholder="search techniques, objectives, projects…" autocomplete="off"></label>
     </div>
     <div class="stats" id="stats"></div>
     <div class="legend">
@@ -371,7 +393,7 @@ HTML = r"""<!doctype html>
       <svg class="edges" id="edges"></svg>
       <div id="canvas"></div>
       <div class="ctl">
-        <button id="zin">+</button><button id="zout">−</button><button id="zfit">⤢</button><button id="zreset">⟲</button>
+        <button id="zin" type="button" aria-label="Zoom in">+</button><button id="zout" type="button" aria-label="Zoom out">−</button><button id="zfit" type="button" aria-label="Fit map">⤢</button><button id="zreset" type="button" aria-label="Reset view">⟲</button>
       </div>
       <div class="hint" id="hint">drag to pan · scroll to zoom · click a node</div>
     </div>
@@ -564,7 +586,7 @@ HTML = r"""<!doctype html>
     var html='';
     html+='<div class="top"><div><h2>'+esc(title)+'</h2><div class="meta">'
       +esc(det.project||'')+(det.level?' · '+esc(det.level):'')+(det.time?' · ~'+det.time+' min':'')
-      +'</div></div><button class="x" id="popx">✕</button></div>';
+      +'</div></div><button class="x" id="popx" type="button" aria-label="Close">✕</button></div>';
     html+='<div class="body">';
     // overview
     html+='<section><h4>overview</h4><p>'+esc(ov.description||n.description||'')+'</p></section>';
@@ -616,7 +638,7 @@ HTML = r"""<!doctype html>
     if(det.video&&det.video.url){
       var emb=ytEmbed(det.video.url);
       html+='<section><h4>technique video</h4>';
-      if(emb){html+='<div class="vid"><iframe loading="lazy" src="'+emb+'" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen></iframe></div>'
+      if(emb){html+='<div class="vid"><iframe title="'+esc(title)+' technique video" loading="lazy" src="'+emb+'" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen></iframe></div>'
         +'<div style="margin-top:8px"><a class="watch" href="'+esc(det.video.url)+'" target="_blank" rel="noopener">▶ open on YouTube ↗</a></div>';}
       else{html+='<a class="watch" href="'+esc(det.video.url)+'" target="_blank" rel="noopener">▶ watch ↗</a>';}
       html+='</section>';

@@ -68,8 +68,8 @@ jobs:
         run: |
           echo "Contents of $PUBLISH_DIR:"
           find "$PUBLISH_DIR" -type f -print
-          # every published file must be one of the known HTML pages
-          unexpected=$(find "$PUBLISH_DIR" -type f ! -name 'index.html' ! -name 'labs.html' ! -name 'costs.html')
+          # every published file must be one of the known HTML pages or the favicon
+          unexpected=$(find "$PUBLISH_DIR" -type f ! -name 'index.html' ! -name 'labs.html' ! -name 'costs.html' ! -name 'favicon.svg')
           if [ -n "$unexpected" ]; then
             echo "::error::Unexpected file(s) in publish dir:"; echo "$unexpected"; exit 1
           fi

@@ -7,9 +7,30 @@ SnapGene, Thermo Fisher, Bio-Rad, IDT, iGEM, Cold Spring Harbor Protocols).
 
 **▶ Live: https://biotech-skill-tree.netlify.app**
 
-**64 nodes · 189 curated resource links · 37 nodes with verified technique videos · one coherent dependency graph**
+**License:** [MIT](LICENSE) — Copyright 2026 Elliot Roth.
+
+**64 nodes · 203 curated resource links · 37 nodes with verified technique videos · one coherent dependency graph**
 that takes a learner from a sterile bench all the way to expressing, purifying, and analysing their own protein —
 and out into computational protein design, genetic circuits, cell-free systems, genome-scale assembly, and biofabrication.
+
+## Preview locally
+
+The site is static HTML. You do not need Node or a database to run it.
+
+```bash
+python3 validate.py          # graph, video, and question checks
+python3 build_viewer.py      # rewrite viewer/index.html from the JSON data
+python3 build_pages.py       # rewrite viewer/labs.html and viewer/costs.html
+python3 -m http.server 8000
+```
+
+Then open:
+
+- http://localhost:8000/viewer/ — skill tree
+- http://localhost:8000/viewer/labs.html — community labs
+- http://localhost:8000/viewer/costs.html — cost calculator
+
+Serve the files over HTTP. A `file://` URL blocks the inline script, so the page looks dead. Rebuild only after you edit the data files. The checked-in HTML is what the site serves.
 
 ### Emerging / job-market skills layer
 
@@ -63,10 +84,11 @@ python build_viewer.py
 netlify deploy --prod --dir=viewer --site=<site-id>
 ```
 
-`netlify.toml` sets `publish = "viewer"` with an SPA catch-all redirect. **Always deploy with an
+`netlify.toml` sets `publish = "viewer"` with an SPA catch-all redirect and the security headers
+(`X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`). **Always deploy with an
 explicit `--dir=viewer`** — this repo lives inside a larger private working folder, and `--dir`
-guarantees only the viewer is ever published. The workflow enforces the same rule: it aborts unless
-the publish directory contains exactly one file, `viewer/index.html`.
+guarantees only the viewer is ever published. The workflow enforces the same rule: it aborts if
+the publish directory contains anything other than `index.html`, `labs.html`, `costs.html`, and `favicon.svg`.
 
 ## Hands-on training kits
 
@@ -104,18 +126,14 @@ openable, and completable from the first visit, whatever you finished before:
 
 ## Interactive viewer (start here)
 
-`viewer/index.html` is a **self-contained, dependency-free** interactive front end — all 43 nodes,
-23 videos and 147 resources all sit inline, so it needs no build step, no database and no
-internet. Fonts and videos load online when they can, and the app itself works offline.
+`viewer/index.html` is a **self-contained, dependency-free** interactive front end. The node
+details, videos, and resources sit inline, so the page needs no database. Fonts and videos load
+online when they can, and the app itself works offline.
 
-**Serve it over HTTP** (do *not* just double-click the file — a `file://` sandbox strips the inline
-script and blocks the YouTube/font requests, which is what made earlier builds look "dead"):
-
-```bash
-cd synbio-skilltree
-python build_viewer.py          # regenerate viewer/index.html from the data (only if data changed)
-python -m http.server 8000      # then open http://localhost:8000/viewer/
-```
+Preview it with the steps in [Preview locally](#preview-locally). Do not open the file with a
+`file://` URL. That sandbox blocks the inline script and the YouTube and font requests, which is
+what made earlier builds look dead. Companion pages live next to the tree: `viewer/labs.html` and
+`viewer/costs.html`.
 
 What it does:
 
@@ -194,7 +212,11 @@ submission, resources[]`), and the graph uses the `TreeDescriptor` / `SkillNode`
 
 ## Loading it
 
-The repo already ships the importer. With Mongo running (see `docker-compose.yml`):
+The public site does not use this importer. Preview the static viewer with the steps under
+[Preview locally](#preview-locally). The commands below apply only if you copy this tree into an
+`open-skill-trees` checkout that already has Mongo running. This repo does not ship `docker-compose.yml`.
+
+With Mongo running:
 
 ```bash
 # treeToDb.ts reads src/data/trees/<name>.json and the linked src/data/skill_nodes/<link>.json
@@ -216,8 +238,8 @@ Branches hang off the spine: a **theory** strand (DNA101, Plasmids101, Backbone 
 gBlock Design, Proteins101), a **PCR** strand (Primer Design → Gradient PCR → Flanking Addition →
 SDM), an **advanced assembly/editing** strand (Gibson, Golden Gate, CRISPR), **reagent-prep**
 side quests (Host Selection, Culturing, DIY Buffer Mixing, Genomic DNA, Gel Imaging, Sequencing),
-and the branches below. Nodes start `locked`, except `intro` (`inProgress`). Completing a node's
-dependencies unlocks it.
+and the branches below. Every node starts open (`defaultStatus: "inProgress"`). Dependencies
+describe the path. They do not lock the node.
 
 ## What's new in this version
 
