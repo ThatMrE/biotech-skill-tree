@@ -88,11 +88,25 @@
       "note": "The classic: transform E. coli to glow green, with selection and controls built in."
     },
     {
-      "name": "Bacterial transformation kit",
+      "name": "Glow-in-the-Dark Bacteria Engineering Kit",
       "vendor": "The ODIN",
-      "url": "https://www.the-odin.com/",
-      "price": "~$100-160",
-      "note": "DIY-friendly heat-shock transformation with a fluorescent/selectable plasmid."
+      "url": "https://the-odin.com/products/gfp-bacteria",
+      "price": "$49.99",
+      "note": "Transform E. coli with a jellyfish GFP gene and see the colonies glow the next day."
+    },
+    {
+      "name": "Glow Lab - Transformation + GFP",
+      "vendor": "Cellsius",
+      "url": "https://cellsius.org/#d-glowlab",
+      "price": "$110",
+      "note": "Competent E. coli, a fluorescent plasmid, selective plates, inducer and a blue-light viewer."
+    },
+    {
+      "name": "Engineer-it Kit (bacterial transformation)",
+      "vendor": "Amino Labs",
+      "url": "https://amino.bio/products/engineer-it-kit",
+      "price": "$48-165",
+      "note": "All the ingredients for one transformation. $48 is the kit for one team and $165 is the kit for eight teams."
     }
   ]
 }

@@ -95,6 +95,13 @@
       "url": "https://www.bio-rad.com/",
       "price": "~$150-250",
       "note": "Classroom PCR with template, primers and master mix."
+    },
+    {
+      "name": "PCR & Gel Analysis Kit",
+      "vendor": "Cellsius",
+      "url": "https://cellsius.org/#d-pcrgel",
+      "price": "$140",
+      "note": "Gel rig with power supply, agarose, safe stain, ladder and loading dye. It has no thermocycler."
     }
   ]
 }

@@ -93,6 +93,13 @@
       "url": "https://www.the-odin.com/",
       "price": "~$25-60",
       "note": "The consumables to drill sterile handling and a 'cone of protection' at the bench."
+    },
+    {
+      "name": "Foundations Lab Kit",
+      "vendor": "Cellsius",
+      "url": "https://cellsius.org/#d-foundations",
+      "price": "$75",
+      "note": "Agar plates, loops, LB broth and gloves, with the sterile-technique and culturing protocols for this tier."
     }
   ]
 }

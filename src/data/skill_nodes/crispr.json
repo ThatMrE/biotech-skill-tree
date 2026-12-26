@@ -79,10 +79,10 @@
   ],
   "kits": [
     {
-      "name": "CRISPR bacterial gene-editing kit",
+      "name": "CRISPR Bacteria Gene Editing Kit",
       "vendor": "The ODIN",
-      "url": "https://www.the-odin.com/",
-      "price": "~$169",
+      "url": "https://the-odin.com/products/crispr-kit",
+      "price": "$149",
       "note": "Edit an E. coli gene at home with gRNA + Cas9 - legal, educational, hands-on."
     },
     {
@@ -91,6 +91,13 @@
       "url": "https://www.idtdna.com/",
       "price": "~$100-300",
       "note": "Research-grade gRNAs and Cas9 protein for real editing experiments."
+    },
+    {
+      "name": "CRISPR Gene-Editing Kit",
+      "vendor": "Cellsius",
+      "url": "https://cellsius.org/#d-crispr",
+      "price": "$125",
+      "note": "Edit a bacterial gene with Cas9, then select the edited colonies on antibiotic plates."
     }
   ]
 }

@@ -658,7 +658,7 @@ HTML = r"""<!doctype html>
           +'<div class="km"><span>'+esc(kt.vendor)+'</span><b>'+esc(kt.price)+'</b></div>'
           +'<div class="kd">'+esc(kt.note)+'</div></a>';
       }).join('')+'</div>'
-        +'<div class="freenote">Prices approximate — confirm with the vendor. Do genetic-modification work only in a legal, registered space.</div>'
+        +'<div class="freenote">Prices approximate — confirm with the vendor. Do genetic-modification work only in a legal, registered space. Kits for each tier are in the <a href="https://cellsius.org/#shop" target="_blank" rel="noopener">Cellsius shop</a>. A parts list for a whole lab is at <a href="https://crablaboratory.com/#box" target="_blank" rel="noopener">Crab Laboratory</a>.</div>'
         +'</section>';
     }
     // Biopunk Lab classes that teach this skill

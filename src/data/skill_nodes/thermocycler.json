@@ -68,17 +68,17 @@
   ],
   "kits": [
     {
-      "name": "miniPCR mini16 thermal cycler",
+      "name": "miniPCR mini16X thermal cycler",
       "vendor": "miniPCR bio",
-      "url": "https://www.minipcr.com/",
-      "price": "~$700-900",
+      "url": "https://www.minipcr.com/product/minipcr-mini16x-thermal-cycler/",
+      "price": "$835",
       "note": "Real, programmable PCR in a palm-sized machine; app-controlled."
     },
     {
       "name": "Bento Lab (built-in thermocycler)",
       "vendor": "Bento Lab",
-      "url": "https://www.bento.bio/",
-      "price": "~$1,000+",
+      "url": "https://bento.bio/product/bento-lab",
+      "price": "$1,599-1,999",
       "note": "PCR + gel + centrifuge together if you want one device for the whole spine."
     }
   ]

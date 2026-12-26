@@ -93,6 +93,13 @@
       "url": "https://www.carolina.com/",
       "price": "~$40-90",
       "note": "Classroom aseptic-technique consumables and safety gear."
+    },
+    {
+      "name": "Foundations Lab Kit",
+      "vendor": "Cellsius",
+      "url": "https://cellsius.org/#d-foundations",
+      "price": "$75",
+      "note": "Agar plates, loops, LB broth and gloves, with the sterile-technique and culturing protocols for this tier."
     }
   ]
 }
