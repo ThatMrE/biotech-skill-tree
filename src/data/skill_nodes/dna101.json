@@ -72,10 +72,10 @@
   ],
   "kits": [
     {
-      "name": "DNA extraction (strawberry/cheek) kit",
-      "vendor": "Amino Labs / Carolina",
-      "url": "https://amino.bio/",
-      "price": "~$15-40",
+      "name": "DNA Extraction Kit (strawberry or saliva)",
+      "vendor": "Amino Labs",
+      "url": "https://amino.bio/products/dna-extraction-kit",
+      "price": "$12-129",
       "note": "See real DNA precipitate with household reagents - the classic first experiment."
     },
     {

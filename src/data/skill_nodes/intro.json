@@ -74,25 +74,39 @@
   ],
   "kits": [
     {
-      "name": "Genetic Engineering Home Lab Kit",
+      "name": "Bioengineering 101 Lab Kit & Course",
       "vendor": "The ODIN",
-      "url": "https://www.the-odin.com/",
-      "price": "~$169",
-      "note": "Everything to run your first bacterial engineering experiment at home - the classic entry point."
+      "url": "https://the-odin.com/products/bioengineering-101-lab-kit-course",
+      "price": "$199.99-349",
+      "note": "A CRISPR and transformation kit with a course. $349 is the full kit and $199.99 is media and plastics only."
     },
     {
-      "name": "DNA Playground (starter)",
+      "name": "DNA Playground",
       "vendor": "Amino Labs",
-      "url": "https://amino.bio/",
-      "price": "~$200+",
-      "note": "All-in-one beginner station: incubation, engineering, and a guided app - built for first-timers."
+      "url": "https://amino.bio/products/dna-playground",
+      "price": "$538-592",
+      "note": "A small station that heats and cools for incubation and heat shock. It has no thermocycler, centrifuge or gel system."
     },
     {
       "name": "Bento Lab (portable molecular lab)",
       "vendor": "Bento Lab",
-      "url": "https://www.bento.bio/",
-      "price": "~$1,000+",
-      "note": "PCR + centrifuge + gel + power in one case - a reusable base for many nodes below."
+      "url": "https://bento.bio/product/bento-lab",
+      "price": "$1,599-1,999",
+      "note": "Thermocycler, centrifuge, gel box and blue-light transilluminator in one 3.5 kg case - a reusable base for many nodes below."
+    },
+    {
+      "name": "Complete Curriculum Lab",
+      "vendor": "Cellsius",
+      "url": "https://cellsius.org/#d-complete",
+      "price": "$399",
+      "note": "The four Cellsius kits and the printed handbook. It has no thermocycler, incubator, centrifuge or pipettes."
+    },
+    {
+      "name": "Crab Box bill of materials",
+      "vendor": "Crab Laboratory",
+      "url": "https://crablaboratory.com/#box",
+      "price": "$56-177",
+      "note": "A parts list for one learner: one kit experiment plus disposables. The Bench and Container tiers are on the same page."
     }
   ]
 }

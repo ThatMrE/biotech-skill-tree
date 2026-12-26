@@ -405,7 +405,8 @@ COSTS_BODY = r"""
   <h1 class="page">What would a hands-on program cost?</h1>
   <p class="lead">Equipment is a one-time, shared cost. Consumables scale per student. Pick who it&rsquo;s for, how you&rsquo;ll
   buy, and which tracks to teach &mdash; the estimate updates live. Planning figures only (&plusmn;~30%); see the
-  <a href="https://crablaboratory.com/" target="_blank" rel="noopener">lab-in-a-box</a> end of the spectrum too.</p>
+  <a href="https://crablaboratory.com/" target="_blank" rel="noopener">lab-in-a-box</a> end of the spectrum too. Ready-made kits for each tier are in the
+  <a href="https://cellsius.org/#shop" target="_blank" rel="noopener">Cellsius shop</a>.</p>
 
   <div class="calc">
     <div class="panel inputs">
@@ -541,7 +542,7 @@ COSTS_BODY = r"""
     }
     if(proc==='share'){notes.push(['info',M.shareModel.note]);}
     if(anyFacility){notes.push(['warn','A selected track (cell culture / flow) realistically needs a shared <b>BSL-2 / core facility</b> — budget bench-time there rather than a home setup.']);}
-    if(mode==='individual'&&capex>1500){notes.push(['info','For one learner this much equipment rarely pays off — consider a <a href="https://crablaboratory.com/" target="_blank" rel="noopener">lab-in-a-box</a> ($40-170) or a community lab instead.']);}
+    if(mode==='individual'&&capex>1500){notes.push(['info','For one learner this much equipment rarely pays off — consider a <a href="https://crablaboratory.com/" target="_blank" rel="noopener">lab-in-a-box</a> ($56-177) or a community lab instead.']);}
 
     document.getElementById('notes').innerHTML=notes.map(function(n){
       return '<div class="nt '+n[0]+'">'+n[1]+'</div>';}).join('');

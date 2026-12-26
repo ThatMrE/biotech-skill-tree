@@ -93,7 +93,7 @@ the publish directory contains anything other than `index.html`, `labs.html`, `c
 ## Hands-on training kits
 
 Every node carries a `kits` array — a purchasable kit (or free online toolset) that lets a learner
-actually *do* the skill, not just read about it. **[KITS.md](KITS.md)** is the full catalogue (111
+actually *do* the skill, not just read about it. **[KITS.md](KITS.md)** is the full catalogue (122
 kits across all 59 skills). The same data renders as a **🧰 hands-on kits** section in each node's popup.
 
 - Vendors span DIY/education (The ODIN, Amino Labs, Bio-Rad Explorer, miniPCR, Edvotek, Carolina) and

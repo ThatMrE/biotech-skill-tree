@@ -8,18 +8,24 @@ A purchasable kit (or free online toolset) to get hands-on with every skill in t
 > skills (mammalian culture, flow cytometry) realistically need a shared BSL-2 / core facility.
 
 ### welcome to the synbio skill tree
-- **[Genetic Engineering Home Lab Kit](https://www.the-odin.com/)** - The ODIN - _~$169_  
-  Everything to run your first bacterial engineering experiment at home - the classic entry point.
-- **[DNA Playground (starter)](https://amino.bio/)** - Amino Labs - _~$200+_  
-  All-in-one beginner station: incubation, engineering, and a guided app - built for first-timers.
-- **[Bento Lab (portable molecular lab)](https://www.bento.bio/)** - Bento Lab - _~$1,000+_  
-  PCR + centrifuge + gel + power in one case - a reusable base for many nodes below.
+- **[Bioengineering 101 Lab Kit & Course](https://the-odin.com/products/bioengineering-101-lab-kit-course)** - The ODIN - _$199.99-349_  
+  A CRISPR and transformation kit with a course. $349 is the full kit and $199.99 is media and plastics only.
+- **[DNA Playground](https://amino.bio/products/dna-playground)** - Amino Labs - _$538-592_  
+  A small station that heats and cools for incubation and heat shock. It has no thermocycler, centrifuge or gel system.
+- **[Bento Lab (portable molecular lab)](https://bento.bio/product/bento-lab)** - Bento Lab - _$1,599-1,999_  
+  Thermocycler, centrifuge, gel box and blue-light transilluminator in one 3.5 kg case - a reusable base for many nodes below.
+- **[Complete Curriculum Lab](https://cellsius.org/#d-complete)** - Cellsius - _$399_  
+  The four Cellsius kits and the printed handbook. It has no thermocycler, incubator, centrifuge or pipettes.
+- **[Crab Box bill of materials](https://crablaboratory.com/#box)** - Crab Laboratory - _$56-177_  
+  A parts list for one learner: one kit experiment plus disposables. The Bench and Container tiers are on the same page.
 
 ### the sterile workspace
 - **[DIY still-air box + sterile supplies](https://www.the-odin.com/)** - The ODIN - _~$30-80_  
   Alcohol lamp, inoculation loops, nitrile gloves, and 70% ethanol - a contamination-safe bench for cheap.
 - **[Bunsen/alcohol burner + PPE set](https://www.carolina.com/)** - Carolina - _~$40-90_  
   Classroom aseptic-technique consumables and safety gear.
+- **[Foundations Lab Kit](https://cellsius.org/#d-foundations)** - Cellsius - _$75_  
+  Agar plates, loops, LB broth and gloves, with the sterile-technique and culturing protocols for this tier.
 
 ### host selection criteria
 - **[Competent E. coli (safe K-12 strain)](https://www.the-odin.com/)** - The ODIN - _~$25-60_  
@@ -32,6 +38,8 @@ A purchasable kit (or free online toolset) to get hands-on with every skill in t
   Hold plates/cultures at 37 C; the DNA Playground also heats and cools.
 - **[Petri dishes + inoculation loops](https://www.carolina.com/)** - Carolina - _~$20-50_  
   Consumables for streaking for single colonies.
+- **[Foundations Lab Kit](https://cellsius.org/#d-foundations)** - Cellsius - _$75_  
+  Agar plates, loops, LB broth and gloves, with the sterile-technique and culturing protocols for this tier.
 
 ### diy buffer mixing
 - **[TAE/TBE buffer + reagents](https://www.edvotek.com/)** - Edvotek - _~$20-50_  
@@ -44,15 +52,19 @@ A purchasable kit (or free online toolset) to get hands-on with every skill in t
   Pour your own selective plates - add the antibiotic after the agar cools to ~50 C.
 - **[Prepared/pourable media kit](https://www.carolina.com/)** - Carolina - _~$25-60_  
   Ready LB broth/agar and plates for classroom microbiology.
+- **[Foundations Lab Kit](https://cellsius.org/#d-foundations)** - Cellsius - _$75_  
+  Agar plates, loops, LB broth and gloves, with the sterile-technique and culturing protocols for this tier.
 
 ### sterile (aseptic) technique
 - **[Aseptic technique training kit](https://www.carolina.com/)** - Carolina - _~$30-80_  
   Streak plates, flame loops and practise contamination-free transfers - the skill everything depends on.
 - **[Alcohol lamp + inoculation loops + agar](https://www.the-odin.com/)** - The ODIN - _~$25-60_  
   The consumables to drill sterile handling and a 'cone of protection' at the bench.
+- **[Foundations Lab Kit](https://cellsius.org/#d-foundations)** - Cellsius - _$75_  
+  Agar plates, loops, LB broth and gloves, with the sterile-technique and culturing protocols for this tier.
 
 ### dna101 (theory)
-- **[DNA extraction (strawberry/cheek) kit](https://amino.bio/)** - Amino Labs / Carolina - _~$15-40_  
+- **[DNA Extraction Kit (strawberry or saliva)](https://amino.bio/products/dna-extraction-kit)** - Amino Labs - _$12-129_  
   See real DNA precipitate with household reagents - the classic first experiment.
 - **[DNA model building set](https://www.carolina.com/)** - Carolina - _~$25-60_  
   Physical double-helix models to internalise antiparallel 5'->3' structure.
@@ -84,14 +96,20 @@ A purchasable kit (or free online toolset) to get hands-on with every skill in t
 ### plasmid insertion (transformation)
 - **[pGLO bacterial transformation kit](https://www.bio-rad.com/)** - Bio-Rad Explorer - _~$150-200_  
   The classic: transform E. coli to glow green, with selection and controls built in.
-- **[Bacterial transformation kit](https://www.the-odin.com/)** - The ODIN - _~$100-160_  
-  DIY-friendly heat-shock transformation with a fluorescent/selectable plasmid.
+- **[Glow-in-the-Dark Bacteria Engineering Kit](https://the-odin.com/products/gfp-bacteria)** - The ODIN - _$49.99_  
+  Transform E. coli with a jellyfish GFP gene and see the colonies glow the next day.
+- **[Glow Lab - Transformation + GFP](https://cellsius.org/#d-glowlab)** - Cellsius - _$110_  
+  Competent E. coli, a fluorescent plasmid, selective plates, inducer and a blue-light viewer.
+- **[Engineer-it Kit (bacterial transformation)](https://amino.bio/products/engineer-it-kit)** - Amino Labs - _$48-165_  
+  All the ingredients for one transformation. $48 is the kit for one team and $165 is the kit for eight teams.
 
 ### agarose gel electrophoresis
-- **[blueGel electrophoresis system](https://www.minipcr.com/)** - miniPCR bio - _~$400-600_  
+- **[blueGel electrophoresis system](https://www.minipcr.com/product/bluegel-electrophoresis-with-built-in-illuminator/)** - miniPCR bio - _$309_  
   Cast, run and view DNA gels with safe blue light - no UV, no EtBr.
 - **[DNA electrophoresis classroom kit](https://www.edvotek.com/)** - Edvotek - _~$100-180_  
   Complete gel rig plus dyes, ladder and samples.
+- **[PCR & Gel Analysis Kit](https://cellsius.org/#d-pcrgel)** - Cellsius - _$140_  
+  Gel rig with power supply, agarose, safe stain, ladder and loading dye. It has no thermocycler.
 
 ### gel illumination & photography
 - **[Blue-light transilluminator](https://www.minipcr.com/)** - miniPCR bio - _~$100-300_  
@@ -120,6 +138,8 @@ A purchasable kit (or free online toolset) to get hands-on with every skill in t
   Guided amplification experiments; pairs with the mini16 cycler.
 - **[PCR amplification kit](https://www.bio-rad.com/)** - Bio-Rad Explorer - _~$150-250_  
   Classroom PCR with template, primers and master mix.
+- **[PCR & Gel Analysis Kit](https://cellsius.org/#d-pcrgel)** - Cellsius - _$140_  
+  Gel rig with power supply, agarose, safe stain, ladder and loading dye. It has no thermocycler.
 
 ### primer design
 - **[Primer3 designer (free)](https://primer3.org/)** - Primer3 - _free_ *(online/free)*  
@@ -164,10 +184,12 @@ A purchasable kit (or free online toolset) to get hands-on with every skill in t
   The classic point-mutation workflow.
 
 ### crispr / cas9
-- **[CRISPR bacterial gene-editing kit](https://www.the-odin.com/)** - The ODIN - _~$169_  
+- **[CRISPR Bacteria Gene Editing Kit](https://the-odin.com/products/crispr-kit)** - The ODIN - _$149_  
   Edit an E. coli gene at home with gRNA + Cas9 - legal, educational, hands-on.
 - **[Alt-R CRISPR-Cas9 reagents](https://www.idtdna.com/)** - IDT - _~$100-300_  
   Research-grade gRNAs and Cas9 protein for real editing experiments.
+- **[CRISPR Gene-Editing Kit](https://cellsius.org/#d-crispr)** - Cellsius - _$125_  
+  Edit a bacterial gene with Cas9, then select the edited colonies on antibiotic plates.
 
 ### proteins101 (theory)
 - **[Fluorescent protein expression kit](https://amino.bio/)** - Amino Labs - _~$100-200_  
@@ -202,7 +224,7 @@ A purchasable kit (or free online toolset) to get hands-on with every skill in t
 ### capstone: express & purify a protein
 - **[Zero to Genetic Engineering Hero (complete)](https://amino.bio/)** - Amino Labs - _~$300-500_  
   A full express-and-analyse arc in one guided kit - a capstone in a box.
-- **[Bento Lab + reagent bundles](https://www.bento.bio/)** - Bento Lab - _~$1,000+_  
+- **[Bento Lab + reagent bundles](https://bento.bio/product/bento-lab)** - Bento Lab - _$1,599-1,999_  
   Reusable hardware to run an end-to-end personal project.
 
 ### beyond the bench: rna, omics & bio-programming
@@ -222,9 +244,9 @@ A purchasable kit (or free online toolset) to get hands-on with every skill in t
   6-8 tube mini-fuge for minipreps and spins; balance your tubes.
 
 ### the thermocycler
-- **[miniPCR mini16 thermal cycler](https://www.minipcr.com/)** - miniPCR bio - _~$700-900_  
+- **[miniPCR mini16X thermal cycler](https://www.minipcr.com/product/minipcr-mini16x-thermal-cycler/)** - miniPCR bio - _$835_  
   Real, programmable PCR in a palm-sized machine; app-controlled.
-- **[Bento Lab (built-in thermocycler)](https://www.bento.bio/)** - Bento Lab - _~$1,000+_  
+- **[Bento Lab (built-in thermocycler)](https://bento.bio/product/bento-lab)** - Bento Lab - _$1,599-1,999_  
   PCR + gel + centrifuge together if you want one device for the whole spine.
 
 ### the spectrophotometer
@@ -268,8 +290,8 @@ A purchasable kit (or free online toolset) to get hands-on with every skill in t
 ### cell-free systems (TX-TL)
 - **[Cell-free / TX-TL expression kit](https://www.the-odin.com/)** - The ODIN (DIY) / myTXTL (research) - _~$150-400_  
   Express protein from DNA in a tube with no living cells; myTXTL is the research-grade extract.
-- **[BioBits-style freeze-dried demos](https://amino.bio/)** - Amino Labs - _~$100-200_  
-  Education cell-free reactions you add water/DNA to - great for biosensors.
+- **[BioBits Central Dogma kit](https://www.minipcr.com/product/biobits-central-dogma/)** - miniPCR bio - _$109_  
+  Freeze-dried cell-free reactions for a class. Add water and DNA, then read the fluorescence.
 
 ### building genomes
 - **[Hierarchical assembly (MoClo) kits](https://www.addgene.org/)** - Addgene - _~$65+/kit_  
@@ -347,4 +369,3 @@ A purchasable kit (or free online toolset) to get hands-on with every skill in t
 - **[Fermentation starter setup](https://www.the-odin.com/)** - (DIY) - _~$50-200_  
   Practice batch/fed-batch control with accessible fermentation gear.
 
-_111 kits across 59 skills._

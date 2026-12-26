@@ -88,8 +88,8 @@
     {
       "name": "blueGel electrophoresis system",
       "vendor": "miniPCR bio",
-      "url": "https://www.minipcr.com/",
-      "price": "~$400-600",
+      "url": "https://www.minipcr.com/product/bluegel-electrophoresis-with-built-in-illuminator/",
+      "price": "$309",
       "note": "Cast, run and view DNA gels with safe blue light - no UV, no EtBr."
     },
     {
@@ -98,6 +98,13 @@
       "url": "https://www.edvotek.com/",
       "price": "~$100-180",
       "note": "Complete gel rig plus dyes, ladder and samples."
+    },
+    {
+      "name": "PCR & Gel Analysis Kit",
+      "vendor": "Cellsius",
+      "url": "https://cellsius.org/#d-pcrgel",
+      "price": "$140",
+      "note": "Gel rig with power supply, agarose, safe stain, ladder and loading dye. It has no thermocycler."
     }
   ]
 }
