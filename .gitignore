@@ -5,3 +5,5 @@ Thumbs.db
 .netlify/
 node_modules/
 *.zip
+.claude/skills/harness/
+.claude/skills/other-models/
